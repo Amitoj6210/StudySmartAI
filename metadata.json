@@ -1,0 +1,7 @@
+{
+  "name": "StudySmart AI",
+  "description": "The ultimate multimodal study companion. Transform photos of handwritten notes, PDFs, or text into interactive learning hubs.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
